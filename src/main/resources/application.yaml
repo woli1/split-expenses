@@ -1,0 +1,33 @@
+
+keycloak:
+  admin:
+    base-url:  ${BASE_URL}
+    admin-realm: ${ADMIN_REALM}
+    target-realm: ${TARGET_REALM}
+    client-id: ${ADMIN_CLI_ID}
+    client-secret: ${CLIENT_SECRET}
+
+server:
+  port: 8083
+
+spring:
+  application:
+    name: split-expenses
+
+  datasource:
+    url: ${DB_URL}
+    username: ${USERNAME}
+    password: ${PASSWORD}
+    driver-class-name: org.postgresql.Driver
+
+
+  jpa:
+    database-platform: org.hibernate.dialect.PostgreSQLDialect
+    hibernate:
+      ddl-auto: create
+    show-sql: true
+    open-in-view: false
+
+
+
+
